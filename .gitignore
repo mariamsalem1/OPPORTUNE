@@ -1,0 +1,22 @@
+# User uploads
+uploads/
+cv_uploads/
+
+# Secrets and local env
+.env
+.env.*
+
+# Logs and temp files
+*.log
+*.tmp
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editors
+.idea/
+.vscode/
+*.swp
+*~
